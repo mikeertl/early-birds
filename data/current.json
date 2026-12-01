@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T08:04:06.251Z",
-  "updatedBy": "akiko",
+  "updatedAt": "2026-12-01T13:51:57.903Z",
+  "updatedBy": "ellen",
   "courts": [
     {
       "id": "court-fb9b4acb-5451-4041-b58d-83169cfbdde1",
@@ -33,7 +33,8 @@
       "durationMinutes": 60,
       "green": [
         "mike-ertl",
-        "akiko"
+        "akiko",
+        "ellen"
       ],
       "reserved": [],
       "createdAt": "2026-11-23T12:24:30.564Z",
