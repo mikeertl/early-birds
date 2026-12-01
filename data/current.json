@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T13:51:57.903Z",
-  "updatedBy": "ellen",
+  "updatedAt": "2026-12-01T13:53:45.992Z",
+  "updatedBy": "arda",
   "courts": [
     {
       "id": "court-fb9b4acb-5451-4041-b58d-83169cfbdde1",
@@ -34,7 +34,8 @@
       "green": [
         "mike-ertl",
         "akiko",
-        "ellen"
+        "ellen",
+        "arda"
       ],
       "reserved": [],
       "createdAt": "2026-11-23T12:24:30.564Z",
