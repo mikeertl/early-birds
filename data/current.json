@@ -1,27 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T09:43:23.862Z",
-  "updatedBy": "dimitar",
+  "updatedAt": "2026-12-02T09:44:16.898Z",
+  "updatedBy": "mike-ertl",
   "courts": [
-    {
-      "id": "court-fb1d2b81-0519-4d11-8d8b-b4e3a2cc4a25",
-      "date": "2026-12-02",
-      "time": "08:00",
-      "courtNumber": 4,
-      "code": "",
-      "location": "nuffield",
-      "bookedBy": "mike-ertl",
-      "durationMinutes": 60,
-      "green": [
-        "mike-ertl",
-        "akiko",
-        "ellen",
-        "arda"
-      ],
-      "reserved": [],
-      "createdAt": "2026-11-23T12:24:30.564Z",
-      "createdBy": "mike-ertl"
-    },
     {
       "id": "court-0e7bd3b5-1c21-4901-9d2d-24571caa409f",
       "date": "2026-12-03",
