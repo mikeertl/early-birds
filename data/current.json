@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T09:44:16.898Z",
+  "updatedAt": "2026-12-02T09:44:41.895Z",
   "updatedBy": "mike-ertl",
   "courts": [
     {
@@ -15,7 +15,8 @@
       "green": [
         "akiko",
         "mike-ertl",
-        "dimitar"
+        "dimitar",
+        "ellen"
       ],
       "reserved": [],
       "createdAt": "2026-11-28T06:43:33.765Z",
