@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T09:44:41.895Z",
-  "updatedBy": "mike-ertl",
+  "updatedAt": "2026-12-03T07:04:31.744Z",
+  "updatedBy": "akiko",
   "courts": [
     {
       "id": "court-0e7bd3b5-1c21-4901-9d2d-24571caa409f",
       "date": "2026-12-03",
       "time": "08:00",
-      "courtNumber": 5,
-      "code": "478719",
-      "location": "alexandra",
+      "courtNumber": 3,
+      "code": "",
+      "location": "nuffield",
       "bookedBy": "akiko",
       "durationMinutes": 60,
       "green": [
