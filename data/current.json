@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T09:56:56.438Z",
-  "updatedBy": "dimitar",
+  "updatedAt": "2026-12-09T12:57:47.427Z",
+  "updatedBy": "mike-ertl",
   "courts": [
     {
       "id": "court-ef2d0a48-c3c7-4123-9cf3-533fe584b44c",
@@ -20,23 +20,6 @@
       ],
       "reserved": [],
       "createdAt": "2026-12-03T07:04:53.593Z",
-      "createdBy": "akiko"
-    },
-    {
-      "id": "court-36a7d4f4-5fc4-416b-9c18-08031e6a7ea8",
-      "date": "2026-12-09",
-      "time": "08:00",
-      "courtNumber": 5,
-      "code": "422208",
-      "location": "alexandra",
-      "bookedBy": "akiko",
-      "durationMinutes": 60,
-      "green": [
-        "akiko",
-        "mike-ertl"
-      ],
-      "reserved": [],
-      "createdAt": "2026-12-03T10:47:57.250Z",
       "createdBy": "akiko"
     },
     {
