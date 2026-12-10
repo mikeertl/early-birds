@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T07:14:44.768Z",
+  "updatedAt": "2026-12-10T07:14:55.304Z",
   "updatedBy": "ellen",
   "courts": [
     {
@@ -83,7 +83,8 @@
       "bookedBy": "dimitar",
       "durationMinutes": 60,
       "green": [
-        "dimitar"
+        "dimitar",
+        "ellen"
       ],
       "reserved": [],
       "createdAt": "2026-12-10T07:10:56.001Z",
