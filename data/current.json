@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T07:15:22.235Z",
-  "updatedBy": "ellen",
+  "updatedAt": "2026-12-10T07:24:27.332Z",
+  "updatedBy": "mike-ertl",
   "courts": [
     {
       "id": "court-ef2d0a48-c3c7-4123-9cf3-533fe584b44c",
@@ -85,7 +85,8 @@
       "durationMinutes": 60,
       "green": [
         "dimitar",
-        "ellen"
+        "ellen",
+        "mike-ertl"
       ],
       "reserved": [],
       "createdAt": "2026-12-10T07:10:56.001Z",
