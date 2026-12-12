@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T13:22:34.051Z",
+  "updatedAt": "2026-12-12T13:22:37.296Z",
   "updatedBy": "arda",
   "courts": [
     {
@@ -50,7 +50,8 @@
       "green": [
         "dimitar",
         "ellen",
-        "mike-ertl"
+        "mike-ertl",
+        "arda"
       ],
       "reserved": [],
       "createdAt": "2026-12-10T07:10:56.001Z",
