@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:34:32.781Z",
+  "updatedAt": "2026-12-14T10:34:48.145Z",
   "updatedBy": "dimitar",
   "courts": [
     {
@@ -51,7 +51,8 @@
       "durationMinutes": 60,
       "green": [
         "akiko",
-        "ellen"
+        "ellen",
+        "dimitar"
       ],
       "reserved": [],
       "createdAt": "2026-12-12T07:15:15.549Z",
