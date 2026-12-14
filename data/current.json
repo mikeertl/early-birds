@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T07:56:47.231Z",
-  "updatedBy": "mike-ertl",
+  "updatedAt": "2026-12-14T10:34:32.781Z",
+  "updatedBy": "dimitar",
   "courts": [
     {
       "id": "court-0e6ba31e-6342-4f83-ae76-80b7eb8022af",
@@ -67,7 +67,8 @@
       "bookedBy": "akiko",
       "durationMinutes": 60,
       "green": [
-        "akiko"
+        "akiko",
+        "dimitar"
       ],
       "reserved": [],
       "createdAt": "2026-12-13T07:04:22.880Z",
