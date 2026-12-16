@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T21:12:30.955Z",
-  "updatedBy": "susan",
+  "updatedAt": "2026-12-16T22:44:15.222Z",
+  "updatedBy": "player-7e2c5953-8717-41e1-9248-4797545e3909",
   "courts": [
     {
       "id": "court-0e6ba31e-6342-4f83-ae76-80b7eb8022af",
@@ -89,7 +89,8 @@
       "bookedBy": "dimitar",
       "durationMinutes": 60,
       "green": [
-        "dimitar"
+        "dimitar",
+        "player-7e2c5953-8717-41e1-9248-4797545e3909"
       ],
       "reserved": [],
       "createdAt": "2026-12-16T08:00:55.208Z",
