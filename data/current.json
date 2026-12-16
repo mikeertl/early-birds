@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T08:00:55.208Z",
+  "updatedAt": "2026-12-16T08:02:01.200Z",
   "updatedBy": "dimitar",
   "courts": [
     {
@@ -80,7 +80,7 @@
     {
       "id": "court-aedae0dd-6203-4b0b-9ac5-0aae68f0a1b7",
       "date": "2026-12-22",
-      "time": "07:00",
+      "time": "07:30",
       "courtNumber": 4,
       "code": "",
       "location": "nuffield",
