@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T11:58:03.824Z",
-  "updatedBy": "player-7e2c5953-8717-41e1-9248-4797545e3909",
+  "updatedAt": "2026-12-16T08:00:55.208Z",
+  "updatedBy": "dimitar",
   "courts": [
     {
       "id": "court-0e6ba31e-6342-4f83-ae76-80b7eb8022af",
@@ -76,6 +76,22 @@
       "reserved": [],
       "createdAt": "2026-12-13T07:04:22.880Z",
       "createdBy": "akiko"
+    },
+    {
+      "id": "court-aedae0dd-6203-4b0b-9ac5-0aae68f0a1b7",
+      "date": "2026-12-22",
+      "time": "07:00",
+      "courtNumber": 4,
+      "code": "",
+      "location": "nuffield",
+      "bookedBy": "dimitar",
+      "durationMinutes": 60,
+      "green": [
+        "dimitar"
+      ],
+      "reserved": [],
+      "createdAt": "2026-12-16T08:00:55.208Z",
+      "createdBy": "dimitar"
     }
   ],
   "bagels": [
