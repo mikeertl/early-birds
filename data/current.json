@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T10:04:37.668Z",
-  "updatedBy": "player-7e2c5953-8717-41e1-9248-4797545e3909",
+  "updatedAt": "2026-12-22T16:42:05.052Z",
+  "updatedBy": "akiko",
   "courts": [
     {
       "id": "court-aedae0dd-6203-4b0b-9ac5-0aae68f0a1b7",
@@ -138,7 +138,8 @@
       "green": [
         "dimitar",
         "mike-ertl",
-        "player-7e2c5953-8717-41e1-9248-4797545e3909"
+        "player-7e2c5953-8717-41e1-9248-4797545e3909",
+        "akiko"
       ],
       "reserved": [],
       "createdAt": "2026-12-22T09:45:40.862Z",
