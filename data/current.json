@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T07:38:47.576Z",
-  "updatedBy": "mike-ertl",
+  "updatedAt": "2026-12-23T21:04:13.292Z",
+  "updatedBy": "dimitar",
   "courts": [
     {
       "id": "court-118a8a56-ecec-46a9-89e7-27a805d1400c",
@@ -137,7 +137,8 @@
       "durationMinutes": 60,
       "green": [
         "mike-ertl",
-        "player-7e2c5953-8717-41e1-9248-4797545e3909"
+        "player-7e2c5953-8717-41e1-9248-4797545e3909",
+        "dimitar"
       ],
       "reserved": [],
       "createdAt": "2026-12-23T07:28:23.090Z",
