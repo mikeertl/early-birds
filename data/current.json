@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T08:24:37.718Z",
+  "updatedAt": "2026-12-24T08:24:40.728Z",
   "updatedBy": "ellen",
   "courts": [
     {
@@ -189,7 +189,8 @@
       "bookedBy": "player-7e2c5953-8717-41e1-9248-4797545e3909",
       "durationMinutes": 60,
       "green": [
-        "player-7e2c5953-8717-41e1-9248-4797545e3909"
+        "player-7e2c5953-8717-41e1-9248-4797545e3909",
+        "ellen"
       ],
       "reserved": [],
       "createdAt": "2026-12-24T08:16:31.160Z",
