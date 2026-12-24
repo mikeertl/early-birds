@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T07:18:56.379Z",
-  "updatedBy": "mike-ertl",
+  "updatedAt": "2026-12-24T07:21:09.679Z",
+  "updatedBy": "dimitar",
   "courts": [
     {
       "id": "court-e152b922-1019-46be-8e8a-006b9a63cabe",
@@ -154,7 +154,8 @@
       "durationMinutes": 60,
       "green": [
         "mike-ertl",
-        "akiko"
+        "akiko",
+        "dimitar"
       ],
       "reserved": [],
       "createdAt": "2026-12-24T07:12:55.798Z",
