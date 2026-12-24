@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T08:16:31.160Z",
-  "updatedBy": "player-7e2c5953-8717-41e1-9248-4797545e3909",
+  "updatedAt": "2026-12-24T08:24:37.718Z",
+  "updatedBy": "ellen",
   "courts": [
     {
       "id": "court-e152b922-1019-46be-8e8a-006b9a63cabe",
@@ -155,8 +155,7 @@
       "green": [
         "mike-ertl",
         "akiko",
-        "dimitar",
-        "ellen"
+        "dimitar"
       ],
       "reserved": [],
       "createdAt": "2026-12-24T07:12:55.798Z",
