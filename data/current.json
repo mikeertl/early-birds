@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T08:24:40.728Z",
-  "updatedBy": "ellen",
+  "updatedAt": "2026-12-24T09:01:43.997Z",
+  "updatedBy": "mike-ertl",
   "courts": [
     {
       "id": "court-e152b922-1019-46be-8e8a-006b9a63cabe",
@@ -173,7 +173,8 @@
       "green": [
         "dimitar",
         "akiko",
-        "player-7e2c5953-8717-41e1-9248-4797545e3909"
+        "player-7e2c5953-8717-41e1-9248-4797545e3909",
+        "player-01f9791d-b964-4c62-83fa-bf9d62d47e0a"
       ],
       "reserved": [],
       "createdAt": "2026-12-24T07:29:28.278Z",
