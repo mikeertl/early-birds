@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T07:57:16.836Z",
-  "updatedBy": "ellen",
+  "updatedAt": "2026-12-24T08:08:33.402Z",
+  "updatedBy": "player-7e2c5953-8717-41e1-9248-4797545e3909",
   "courts": [
     {
       "id": "court-e152b922-1019-46be-8e8a-006b9a63cabe",
@@ -173,7 +173,8 @@
       "durationMinutes": 60,
       "green": [
         "dimitar",
-        "akiko"
+        "akiko",
+        "player-7e2c5953-8717-41e1-9248-4797545e3909"
       ],
       "reserved": [],
       "createdAt": "2026-12-24T07:29:28.278Z",
