@@ -1,27 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T21:04:13.292Z",
-  "updatedBy": "dimitar",
+  "updatedAt": "2026-12-24T07:11:23.241Z",
+  "updatedBy": "mike-ertl",
   "courts": [
-    {
-      "id": "court-118a8a56-ecec-46a9-89e7-27a805d1400c",
-      "date": "2026-12-23",
-      "time": "08:30",
-      "courtNumber": 4,
-      "code": "",
-      "location": "nuffield",
-      "bookedBy": "dimitar",
-      "durationMinutes": 60,
-      "green": [
-        "dimitar",
-        "mike-ertl",
-        "player-7e2c5953-8717-41e1-9248-4797545e3909",
-        "arda"
-      ],
-      "reserved": [],
-      "createdAt": "2026-12-16T08:02:40.172Z",
-      "createdBy": "dimitar"
-    },
     {
       "id": "court-e152b922-1019-46be-8e8a-006b9a63cabe",
       "date": "2026-12-24",
