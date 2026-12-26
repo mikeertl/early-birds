@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T07:34:08.002Z",
-  "updatedBy": "dimitar",
+  "updatedAt": "2026-12-26T10:48:52.052Z",
+  "updatedBy": "mike-ertl",
   "courts": [
     {
       "id": "court-dd55e907-5d67-4da5-9562-66cb77bbb053",
@@ -190,7 +190,8 @@
       "bookedBy": "dimitar",
       "durationMinutes": 60,
       "green": [
-        "dimitar"
+        "dimitar",
+        "mike-ertl"
       ],
       "reserved": [],
       "createdAt": "2026-12-26T07:32:45.685Z",
