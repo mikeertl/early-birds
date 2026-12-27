@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T17:28:22.863Z",
+  "updatedAt": "2026-12-27T17:28:27.844Z",
   "updatedBy": "arda",
   "courts": [
     {
@@ -102,7 +102,8 @@
       "green": [
         "mike-ertl",
         "player-7e2c5953-8717-41e1-9248-4797545e3909",
-        "dimitar"
+        "dimitar",
+        "arda"
       ],
       "reserved": [],
       "createdAt": "2026-12-23T07:28:23.090Z",
