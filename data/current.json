@@ -1,59 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T13:32:50.021Z",
-  "updatedBy": "mike-ertl",
+  "updatedAt": "2026-12-29T07:35:47.652Z",
+  "updatedBy": "dimitar",
   "courts": [
-    {
-      "id": "court-f721549f-c2fa-413a-8613-2ba82010429b",
-      "date": "2026-12-28",
-      "time": "14:00",
-      "courtNumber": 3,
-      "code": "",
-      "location": "nuffield",
-      "bookedBy": "dimitar",
-      "durationMinutes": 60,
-      "green": [
-        "dimitar",
-        "mike-ertl"
-      ],
-      "reserved": [],
-      "createdAt": "2026-12-21T09:42:11.136Z",
-      "createdBy": "dimitar"
-    },
-    {
-      "id": "court-e137beaf-444f-4268-8017-e66eedc91e06",
-      "date": "2026-12-28",
-      "time": "15:00",
-      "courtNumber": 3,
-      "code": "",
-      "location": "nuffield",
-      "bookedBy": "mike-ertl",
-      "durationMinutes": 60,
-      "green": [
-        "mike-ertl",
-        "dimitar"
-      ],
-      "reserved": [],
-      "createdAt": "2026-12-21T14:32:19.037Z",
-      "createdBy": "mike-ertl"
-    },
-    {
-      "id": "court-b15abf85-0b51-4d42-b0eb-4396f0a6d720",
-      "date": "2026-12-28",
-      "time": "09:00",
-      "courtNumber": 3,
-      "code": "",
-      "location": "nuffield",
-      "bookedBy": "akiko",
-      "durationMinutes": 60,
-      "green": [
-        "akiko",
-        "player-7e2c5953-8717-41e1-9248-4797545e3909"
-      ],
-      "reserved": [],
-      "createdAt": "2026-12-21T20:08:58.232Z",
-      "createdBy": "akiko"
-    },
     {
       "id": "court-73fbd93a-248f-4c1d-9055-3bb3da70be9e",
       "date": "2026-12-29",
