@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T06:56:12.685Z",
+  "updatedAt": "2026-12-30T06:56:33.397Z",
   "updatedBy": "dimitar",
   "courts": [
     {
@@ -194,7 +194,8 @@
       "bookedBy": "player-7e2c5953-8717-41e1-9248-4797545e3909",
       "durationMinutes": 60,
       "green": [
-        "player-7e2c5953-8717-41e1-9248-4797545e3909"
+        "player-7e2c5953-8717-41e1-9248-4797545e3909",
+        "dimitar"
       ],
       "reserved": [],
       "createdAt": "2026-12-29T20:14:49.725Z",
