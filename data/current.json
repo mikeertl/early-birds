@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T20:11:10.557Z",
-  "updatedBy": "ellen",
+  "updatedAt": "2027-01-01T20:26:33.930Z",
+  "updatedBy": "dimitar",
   "courts": [
     {
       "id": "court-6db2d7c0-e1e9-433b-b013-27abfa91ef84",
@@ -173,7 +173,8 @@
       "bookedBy": "player-7e2c5953-8717-41e1-9248-4797545e3909",
       "durationMinutes": 60,
       "green": [
-        "player-7e2c5953-8717-41e1-9248-4797545e3909"
+        "player-7e2c5953-8717-41e1-9248-4797545e3909",
+        "dimitar"
       ],
       "reserved": [],
       "createdAt": "2027-01-01T17:48:30.232Z",
