@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T07:46:29.732Z",
-  "updatedBy": "player-7e2c5953-8717-41e1-9248-4797545e3909",
+  "updatedAt": "2027-01-01T10:40:30.674Z",
+  "updatedBy": "akiko",
   "courts": [
     {
       "id": "court-6db2d7c0-e1e9-433b-b013-27abfa91ef84",
@@ -127,22 +127,6 @@
       "reserved": [],
       "createdAt": "2026-12-29T20:15:40.526Z",
       "createdBy": "player-7e2c5953-8717-41e1-9248-4797545e3909"
-    },
-    {
-      "id": "court-d614b625-e6dd-408b-92da-fa5bfa1e1213",
-      "date": "2027-01-04",
-      "time": "07:00",
-      "courtNumber": 4,
-      "code": "",
-      "location": "nuffield",
-      "bookedBy": "akiko",
-      "durationMinutes": 60,
-      "green": [
-        "akiko"
-      ],
-      "reserved": [],
-      "createdAt": "2026-12-30T12:30:10.147Z",
-      "createdBy": "akiko"
     },
     {
       "id": "court-803701d9-d2d1-49d3-b3c4-a6b99aa6d674",
