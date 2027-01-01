@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T17:47:39.254Z",
+  "updatedAt": "2027-01-01T17:48:30.232Z",
   "updatedBy": "player-7e2c5953-8717-41e1-9248-4797545e3909",
   "courts": [
     {
@@ -160,6 +160,22 @@
       ],
       "reserved": [],
       "createdAt": "2027-01-01T17:47:39.254Z",
+      "createdBy": "player-7e2c5953-8717-41e1-9248-4797545e3909"
+    },
+    {
+      "id": "court-dee9e84a-d2a0-4b89-84c2-023c02d15e69",
+      "date": "2027-01-08",
+      "time": "08:00",
+      "courtNumber": 4,
+      "code": "",
+      "location": "nuffield",
+      "bookedBy": "player-7e2c5953-8717-41e1-9248-4797545e3909",
+      "durationMinutes": 60,
+      "green": [
+        "player-7e2c5953-8717-41e1-9248-4797545e3909"
+      ],
+      "reserved": [],
+      "createdAt": "2027-01-01T17:48:30.232Z",
       "createdBy": "player-7e2c5953-8717-41e1-9248-4797545e3909"
     }
   ],
