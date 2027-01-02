@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T06:54:46.229Z",
+  "updatedAt": "2027-01-02T08:06:03.560Z",
   "updatedBy": "mike-ertl",
   "courts": [
     {
@@ -173,7 +173,8 @@
       "bookedBy": "akiko",
       "durationMinutes": 60,
       "green": [
-        "akiko"
+        "akiko",
+        "mike-ertl"
       ],
       "reserved": [],
       "createdAt": "2027-01-01T20:58:09.744Z",
